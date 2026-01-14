@@ -1,4 +1,7 @@
 {
   "name": "yarn-pnp-speed-test",
-  "packageManager": "yarn@4.12.0"
+  "packageManager": "yarn@4.12.0",
+  "dependencies": {
+    "vitest": "^4.0.17"
+  }
 }
