@@ -1,0 +1,4 @@
+{
+  "name": "yarn-pnp-speed-test",
+  "packageManager": "yarn@4.12.0"
+}
